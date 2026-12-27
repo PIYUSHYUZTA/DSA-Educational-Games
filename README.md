@@ -1,130 +1,84 @@
-# 🎮 DSA Educational Games
+# DSA Educational Games
 
-An interactive web-based platform for learning Data Structures and Algorithms through games.
+> Practice stacks, sorting and pathfinding by playing small games in your browser.
 
-## 🌟 Features
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-- **6 Interactive Games** teaching different DSA concepts
-- **User Authentication** with file-based storage
-- **Professional UI** with smooth animations
-- **Real-time Gameplay** with score tracking
-- **C Backend Integration** for DSA implementations
+This is a small arcade that turns data structures and algorithms (DSA) into games. You race a bubble sort, try to beat a breadth-first search to the end of a grid, and watch a stack grow and shrink one block at a time.
 
-## 🎮 Games
+## Key features
 
-1. **Tower Defense** - Stack (LIFO) + Queue (FIFO)
-2. **Maze Runner** - BFS/DFS Pathfinding
-3. **Memory Master** - Stack for Undo/Redo
-4. **Sorting Race** - Sorting Algorithms Visualization
-5. **Path Finder** - Dijkstra's Algorithm
-6. **Stack Attack** - Stack Operations
+| Game | Your goal | Idea behind it |
+| --- | --- | --- |
+| **Sorting Race** | Drag bars into order before the computer finishes (5 levels) | Bubble sort |
+| **Path Finder** | Reach the end of the grid before the computer does (5 levels) | Breadth-first search |
+| **Maze Runner** | Reach the green exit before the timer runs out (5 levels) | Mazes built with depth-first search |
+| **Stack Attack** | Let falling blocks build a stack to its target height, and pop the top one when you like (5 levels) | Stacks: last in, first out |
+| **Memory Master** | Match more pairs than the computer (3 levels) | Memory and matching |
+| **Tower Defense** | Place towers to stop waves of enemies | In progress: the match currently ends right after it starts |
 
-## 🛠️ Tech Stack
+The site also has a 3D game menu, sound effects and local player accounts. The `c_backend` folder holds small C programs built on the same ideas, such as a bracket checker, a bank queue, a task scheduler with a priority queue, and a text editor with undo and redo.
 
-- **Frontend**: React, HTML5 Canvas, CSS3
-- **Backend**: Node.js, Express
-- **DSA Logic**: C Programming
-- **Animations**: GSAP
-- **Storage**: JSON file-based
+## Screenshot
 
-## 📋 Prerequisites
+![DSA Educational Games screenshot](docs/screenshot.png)
 
-- Node.js (v14 or higher)
-- GCC compiler (for C programs)
-- Modern web browser
+<!-- Placeholder image: replace docs/screenshot.png with a real screenshot and keep the same file name. -->
 
-## 🚀 Quick Start
+## Quick start
 
-### 1. Install Dependencies
+**You need:** [Node.js](https://nodejs.org) 18 or newer, [Git](https://git-scm.com) and an internet connection, because the page loads React and GSAP from the web.
 
-```bash
-npm install
-```
+**On Windows,** run these commands in Command Prompt. PowerShell blocks `npm` by default.
 
-### 2. Compile C Programs (Optional)
+1. Get the code and install it:
 
-```bash
-gcc c_backend/bracket_checker.c -o c_backend/bracket_checker.exe
-gcc c_backend/queue.c -o c_backend/queue.exe
-```
+   ```bash
+   git clone https://github.com/PIYUSHYUZTA/-DSA-Educational-game.git dsa-games
+   cd dsa-games
+   npm install
+   ```
 
-### 3. Start Server
+2. Start the server. Press Ctrl+C when you want to stop it.
 
-```bash
-node server.js
-```
+   ```bash
+   npm start
+   ```
 
-### 4. Open Browser
+3. Open <http://localhost:3000> in your browser.
 
-Navigate to: `http://localhost:3000`
+## How to use it
 
-## 📁 Project Structure
+1. Click **New player? Register**, make up a username and password, and click **Create Account**.
+2. Click **Already have account? Login**, sign in and click **Enter Game**.
+3. Pick a game from the menu and press its start button.
 
-```
-game.Pbl/
-├── public/              # Frontend files
-│   ├── index.html       # Main page
-│   ├── app-professional.js
-│   ├── all-games-working.js
-│   ├── games-4-5-6.js
-│   └── sounds/          # Audio files
-├── c_backend/           # C programs for DSA
-├── data/                # User data storage
-├── server.js            # Node.js server
-└── package.json         # Dependencies
-```
+| Game | Controls |
+| --- | --- |
+| Sorting Race | Drag the bars with the mouse |
+| Path Finder | Click the next square along your path |
+| Maze Runner | Arrow keys or WASD |
+| Stack Attack | Space pops the top block and costs 5 points |
+| Memory Master | Click two cards to flip them |
 
-## 🎯 How It Works
+**Play on your own computer only.** This is a learning project, and it isn't safe to put on the internet. Passwords are saved as plain text in `data/users.json`, so don't use a real one.
 
-1. **Frontend** (React) handles UI and user interactions
-2. **Backend** (Node.js) manages API requests and authentication
-3. **C Programs** implement core DSA logic
-4. **File Storage** saves user data in JSON format
+## Tech stack
 
-## 🔐 Authentication
+- **Games:** JavaScript, HTML Canvas, React 18, GSAP
+- **Server:** Node.js, Express
+- **Console programs:** C
 
-User authentication uses file-based storage:
-- Users stored in `data/users.json`
-- Authentication logic in `USER_AUTHENTICATION_FILE.js`
-- Simple read/write operations
+## What's next
 
-## 🎨 UI Features
+- Fix the wave timing in Tower Defense
+- Save scores between visits
+- Store passwords safely
 
-- Smooth GSAP animations
-- Interactive particle system
-- Glassmorphism design
-- Sound effects
-- Responsive layout
+## Author
 
-## 📚 Learning Objectives
-
-Students learn:
-- Stack (LIFO) operations
-- Queue (FIFO) operations
-- Graph traversal (BFS/DFS)
-- Sorting algorithms
-- Shortest path algorithms
-- File handling
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-- Add new games
-- Improve existing features
-- Fix bugs
-- Enhance documentation
-
-## 📄 License
-
-This project is for educational purposes.
-
-## 👨‍💻 Author
-
-Created as a PBL (Project-Based Learning) project to make DSA learning interactive and fun.
-
-## 🙏 Acknowledgments
-
-- GSAP for animations
-- React for UI framework
-- Express for backend
-- All open-source contributors
+Piyush Nawani · [GitHub](https://github.com/PIYUSHYUZTA) · [LinkedIn](https://www.linkedin.com/in/piyush-nawani-b60030249)
