@@ -25,3 +25,7 @@ build/
 # Temporary files
 *.tmp
 *.temp
+
+# Local user accounts (contain passwords)
+data/users.json
+data/users.txt
