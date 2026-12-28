@@ -25,9 +25,7 @@ The site also has a 3D game menu, sound effects and local player accounts. The `
 
 ## Screenshot
 
-![DSA Educational Games screenshot](docs/screenshot.png)
-
-<!-- Placeholder image: replace docs/screenshot.png with a real screenshot and keep the same file name. -->
+![The arcade menu with six games: Tower Defense, Maze Runner, Memory Master, Sorting Race, Path Finder and Stack Attack](docs/screenshot.jpg)
 
 ## Quick start
 
