@@ -77,6 +77,10 @@ The site also has a 3D game menu, sound effects and local player accounts. The `
 - Save scores between visits
 - Store passwords safely
 
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. Start with an [issue](https://github.com/PIYUSHYUZTA/-DSA-Educational-game/issues), or read [how to contribute](https://github.com/PIYUSHYUZTA/.github/blob/main/CONTRIBUTING.md).
+
 ## License
 
 [MIT](LICENSE). You can use, change and share the code, as long as you keep the license text with it.
