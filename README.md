@@ -36,7 +36,7 @@ The site also has a 3D game menu, sound effects and local player accounts. The `
 1. Get the code and install it:
 
    ```bash
-   git clone https://github.com/PIYUSHYUZTA/-DSA-Educational-game.git dsa-games
+   git clone https://github.com/PIYUSHYUZTA/DSA-Educational-Games.git dsa-games
    cd dsa-games
    npm install
    ```
@@ -79,7 +79,7 @@ The site also has a 3D game menu, sound effects and local player accounts. The `
 
 ## Contributing
 
-Bug reports, ideas and pull requests are welcome. Start with an [issue](https://github.com/PIYUSHYUZTA/-DSA-Educational-game/issues), or read [how to contribute](https://github.com/PIYUSHYUZTA/.github/blob/main/CONTRIBUTING.md).
+Bug reports, ideas and pull requests are welcome. Start with an [issue](https://github.com/PIYUSHYUZTA/DSA-Educational-Games/issues), or read [how to contribute](https://github.com/PIYUSHYUZTA/.github/blob/main/CONTRIBUTING.md).
 
 ## License
 
